@@ -1,0 +1,346 @@
+.secretary-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+.header-left h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #333;
+}
+
+.header-left .subtitle {
+  margin: 5px 0 0 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.header-right {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-new-appointment {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.btn-new-appointment:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.btn-logout {
+  padding: 12px 24px;
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-logout:hover {
+  background: #d32f2f;
+  transform: translateY(-2px);
+}
+
+.appointment-form-container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.appointments-container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.filters-section {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.date-filter,
+.status-filter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.date-filter label,
+.status-filter label {
+  font-weight: 600;
+  color: #333;
+}
+
+.date-input,
+.status-select {
+  padding: 10px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.btn-today {
+  padding: 10px 20px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-today:hover {
+  background: #5568d3;
+}
+
+.summary {
+  margin-left: auto;
+  display: flex;
+  gap: 20px;
+}
+
+.summary-item {
+  font-size: 15px;
+  color: #666;
+}
+
+.summary-item strong {
+  color: #667eea;
+  font-size: 18px;
+}
+
+.loading {
+  text-align: center;
+  padding: 60px;
+  color: #999;
+  font-size: 18px;
+}
+
+.no-data {
+  text-align: center;
+  padding: 60px;
+  color: #999;
+}
+
+.no-data p {
+  font-size: 18px;
+  margin: 0;
+}
+
+.appointments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.appointment-item {
+  display: flex;
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px;
+  transition: all 0.2s ease;
+  border-left: 5px solid #667eea;
+}
+
+.appointment-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateX(5px);
+}
+
+.apt-time-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 100px;
+  padding-right: 20px;
+  border-right: 2px solid #e0e0e0;
+}
+
+.apt-time-section .time {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+.apt-time-section .separator {
+  margin: 5px 0;
+  color: #999;
+}
+
+.apt-time-section .duration {
+  font-size: 12px;
+  color: #666;
+  margin-top: 5px;
+}
+
+.apt-info-section {
+  flex: 1;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.apt-client h3 {
+  margin: 0 0 5px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.apt-client .phone {
+  font-size: 14px;
+  color: #666;
+}
+
+.apt-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.detail-item .label {
+  font-weight: 600;
+  color: #666;
+  min-width: 70px;
+}
+
+.detail-item .value {
+  color: #333;
+}
+
+.detail-item.notes {
+  background: white;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.room-badge {
+  padding: 4px 12px;
+  border-radius: 4px;
+  color: white;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.apt-actions-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 120px;
+}
+
+.status-badge {
+  padding: 6px 14px;
+  border-radius: 12px;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.btn-cancel {
+  padding: 8px 16px;
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-cancel:hover {
+  background: #d32f2f;
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .dashboard-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .header-right {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .header-right button {
+    flex: 1;
+  }
+
+  .filters-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .summary {
+    margin-left: 0;
+  }
+
+  .appointment-item {
+    flex-direction: column;
+  }
+
+  .apt-time-section {
+    flex-direction: row;
+    justify-content: space-around;
+    border-right: none;
+    border-bottom: 2px solid #e0e0e0;
+    padding: 0 0 15px 0;
+    margin-bottom: 15px;
+  }
+
+  .apt-actions-section {
+    flex-direction: row;
+    width: 100%;
+    align-items: center;
+  }
+}

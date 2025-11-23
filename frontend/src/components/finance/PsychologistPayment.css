@@ -1,0 +1,180 @@
+/* PsychologistPayment.css & ClientDebtSummary.css - Paylaşılan stiller */
+
+.psychologist-payment-modal,
+.client-debt-summary-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.psychologist-payment-content {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 700px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.psychologist-info-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.psychologist-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: white;
+  color: #667eea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.psychologist-details h3 {
+  margin: 0 0 5px 0;
+}
+
+.psychologist-details p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 14px;
+}
+
+.pending-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.summary-item {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.summary-item.total {
+  background: #e8f8f5;
+  border-left: 4px solid #2ecc71;
+}
+
+.summary-icon {
+  font-size: 32px;
+}
+
+.summary-label {
+  font-size: 13px;
+  color: #7f8c8d;
+  margin-bottom: 5px;
+}
+
+.summary-value {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.info-message {
+  background: #e8f8f5;
+  color: #27ae60;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  border-left: 4px solid #27ae60;
+}
+
+.pending-sessions-section {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 2px solid #e0e0e0;
+}
+
+.toggle-sessions-btn {
+  width: 100%;
+  padding: 12px;
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.sessions-list {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.session-item {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.session-info {
+  flex: 1;
+}
+
+.session-date {
+  font-size: 13px;
+  color: #7f8c8d;
+  margin-bottom: 5px;
+}
+
+.session-client {
+  font-size: 14px;
+  color: #2c3e50;
+  font-weight: 500;
+}
+
+.session-amount {
+  text-align: right;
+}
+
+.amount-label {
+  font-size: 11px;
+  color: #7f8c8d;
+  display: block;
+  margin-bottom: 3px;
+}
+
+.amount-value {
+  font-size: 16px;
+  font-weight: bold;
+  color: #2ecc71;
+}
+
+.loading {
+  padding: 60px;
+  text-align: center;
+  color: #667eea;
+  font-size: 18px;
+}
